@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 绘画提示词增强器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 AI 绘画提示词增强器</h1>
+            <div class="student-info">
+                <span>学号：202335020541</span>
+                <span>姓名：吴嘉隽</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="prompt">输入简单描述：</label>
+                <textarea id="prompt" rows="3" placeholder="例如：一只猫坐在月亮上，星空背景"></textarea>
+            </div>
+
+            <div class="params-section">
+                <h3>⚙️ 参数调整</h3>
+                <div class="param">
+                    <label>🎨 风格：</label>
+                    <select id="style">
+                        <option value="写实">写实</option>
+                        <option value="二次元">二次元</option>
+                        <option value="油画">油画</option>
+                        <option value="赛博朋克">赛博朋克</option>
+                        <option value="水墨风">水墨风</option>
+                    </select>
+                </div>
+                <div class="param">
+                    <label>📏 长度：</label>
+                    <input type="range" id="length" min="20" max="150" value="70">
+                    <span id="lengthValue">70</span> 字
+                </div>
+                <div class="param">
+                    <label>✨ 细节：</label>
+                    <select id="detail">
+                        <option value="简洁">简洁</option>
+                        <option value="详细" selected>详细</option>
+                        <option value="极致详细">极致详细</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="enhanceBtn">🚀 生成增强提示词</button>
+
+            <div class="output-section">
+                <h3>📝 增强后的提示词：</h3>
+                <div id="result" class="result-box">
+                    点击按钮，AI 将为你生成专业绘画提示词...
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
